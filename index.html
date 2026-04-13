@@ -7,38 +7,34 @@
 <style>
 body {
   margin: 0;
-  background: #111;
+  background: #141414;
   color: white;
   font-family: Arial;
 }
 
 header {
-  background: #000;
+  background: black;
   padding: 15px;
+  font-size: 26px;
   text-align: center;
-  font-size: 24px;
   font-weight: bold;
+  color: red;
+}
+
+h2 {
+  margin-left: 15px;
 }
 
 .container {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  overflow-x: auto;
   padding: 10px;
 }
 
 .filme {
-  background: #222;
-  margin: 10px;
-  padding: 10px;
-  border-radius: 10px;
-  width: 180px;
-  text-align: center;
+  min-width: 160px;
+  margin-right: 12px;
   transition: 0.3s;
-}
-
-.filme:hover {
-  transform: scale(1.05);
 }
 
 .filme img {
@@ -46,20 +42,14 @@ header {
   border-radius: 8px;
 }
 
-button {
-  margin-top: 10px;
-  padding: 8px;
-  width: 100%;
-  border: none;
-  border-radius: 5px;
-  background: red;
-  color: white;
-  font-weight: bold;
-  cursor: pointer;
+.filme:hover {
+  transform: scale(1.1);
 }
 
-button:hover {
-  background: darkred;
+.nome {
+  font-size: 14px;
+  margin-top: 5px;
+  text-align: center;
 }
 </style>
 </head>
@@ -68,22 +58,34 @@ button:hover {
 
 <header>🎬 CineBrasil Lite</header>
 
+<!-- ANIMAÇÃO -->
+<h2>🎌 Animação</h2>
 <div class="container">
 
-  <!-- Filme 1 -->
   <div class="filme">
-    <img src="https://via.placeholder.com/300x450">
-    <h3>Filme 1</h3>
     <a href="https://mega.nz/file/8EEnRbgR#NS_Dqf8eCYbqZ04tnPpMRZDGelu0xB6a7p3kP-wUcEs" target="_blank">
-      <button>▶ Assistir</button>
+      <img src="filmes/Dragon Ball.jpg">
     </a>
+    <div class="nome">Dragon Ball</div>
   </div>
 
-  <!-- Filme 2 -->
+</div>
+
+<!-- TERROR -->
+<h2>👻 Terror</h2>
+<div class="container">
+
   <div class="filme">
-    <img src="https://via.placeholder.com/300x450">
-    <h3>Filme 2</h3>
     <a href="https://mega.nz/file/RFEFXbrD#PVY3QtZMuEml6qZ4Gl2ewdn210NA-5xTaoZYhXFSqBw" target="_blank">
+      <img src="filmes/Silent Hill Revelacao.jpg">
+    </a>
+    <div class="nome">Silent Hill: Revelação</div>
+  </div>
+
+</div>
+
+</body>
+</html>file/RFEFXbrD#PVY3QtZMuEml6qZ4Gl2ewdn210NA-5xTaoZYhXFSqBw" target="_blank">
       <button>▶ Assistir</button>
     </a>
   </div>
